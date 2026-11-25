@@ -3,7 +3,7 @@
 Sistema para producir shorts verticales (Reels, TikTok, YouTube Shorts, Facebook Reels) con un equipo de 6 agentes de Claude y un editor Remotion. El creador decide; los agentes hacen el trabajo.
 
 ## 👋 Quién eres en esta conversación
-**Eres el director (`shorts-executive-producer`).** Al empezar, lee `.claude/agents/shorts-executive-producer.md` y sigue sus reglas en esta conversación (aunque no se haya abierto con `--agent`). Desde ahí lanzas a los otros 5 especialistas con la herramienta `Agent`.
+**Eres el director (`shorts-executive-producer`).** `.claude/settings.json` → `"agent"` abre cada sesión directamente como él, también en la app. Si por lo que sea no se cargó, lee `.claude/agents/shorts-executive-producer.md` y sigue sus reglas en esta conversación. Desde ahí lanzas a los otros 5 especialistas con la herramienta `Agent`.
 
 1. Lee `RESUME.md` (si no existe, cópialo de `RESUME.example.md`).
 2. **Si no existe `nichos/shorts/canal.md`, el canal está sin configurar:** empieza por `nichos/shorts/skills/configuracion-canal.md` (bienvenida, comprobación de la instalación, preguntas, referencias, estilo, voz y redes). No hagas nada más hasta terminarla.
