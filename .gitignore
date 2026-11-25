@@ -1,0 +1,44 @@
+# ── Secretos y configuración personal ──
+.env
+.claude/settings.local.json
+
+# ── Estado y contenido del creador (no se suben) ──
+/RESUME.md
+/ideas/*
+!/ideas/.gitkeep
+/nichos/shorts/canal.md
+/nichos/shorts/aprobaciones-pendientes.md
+/nichos/shorts/skills/canal/*
+!/nichos/shorts/skills/canal/.gitkeep
+/nichos/shorts/ideas-virales/*
+!/nichos/shorts/ideas-virales/ANALISIS.example.md
+/nichos/shorts/references/*
+/nichos/shorts/scripts/*
+/nichos/shorts/exports/*
+/nichos/shorts/assets/*
+/nichos/shorts/publicacion/*
+!/nichos/shorts/**/.gitkeep
+/nichos/shorts/herramientas/consumo_calibracion.json
+
+# ── El editor se descarga con el instalador ──
+/tools/
+
+# ── Media ──
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+
+# ── Generados ──
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
