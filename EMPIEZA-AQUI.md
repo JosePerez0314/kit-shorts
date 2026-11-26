@@ -34,7 +34,8 @@ Si algo sale en rojo o amarillo, no pasa nada: haz una captura y sigue con el pa
    ```
    ELEVENLABS_API_KEY=sk_1234abcd…   ← tu clave real
    ```
-5. Guarda con **Ctrl+S** y cierra VS Code.
+5. Mira la barra de abajo a la derecha de VS Code: si pone **CRLF**, haz clic y elige **LF**.
+6. Guarda con **Ctrl+S** y cierra VS Code.
 
 > Si no ves `.env`, copia `.env.example`, pégalo en la misma carpeta y cámbiale el nombre a `.env`.
 > **Tu clave nunca se sube a GitHub** (`.env` está excluido) y **no la escribas nunca en el chat de Claude**: Claude la usa sin verla.
@@ -70,6 +71,6 @@ Después, cada video empieza con: *«Quiero hacer un short sobre …»*.
 | `instalar.bat` se cierra enseguida | Clic derecho en `instalar.ps1` → **Ejecutar con PowerShell** |
 | «winget no se reconoce» | Microsoft Store → busca «Instalador de aplicación» → Actualizar, y repite el paso 2 |
 | La pestaña Code no aparece | Actualiza la app de Claude (menú → Buscar actualizaciones) |
-| Claude dice que la clave no funciona (401) | Vuelve al paso 3 y pégala otra vez: suele faltar un trozo o sobrar un espacio |
+| Claude dice que la clave no funciona (`invalid_api_key`, 400 o 401) | Pídele «comprueba mi clave de ElevenLabs»: ejecuta `comprobar_elevenlabs.py`, dice qué pasa (CRLF, `.env.txt`, comillas…) y lo arregla con `--arreglar`. Si dice que la clave no es válida, crea otra en ElevenLabs y pégala de nuevo |
 | Claude dice «permiso denegado» | Díselo tal cual: «¿qué regla falta en settings.json?» |
 | Se acabó el uso de Claude a mitad de un video | Espera al reinicio y escribe «sigue»: retoma desde lo que ya está guardado |

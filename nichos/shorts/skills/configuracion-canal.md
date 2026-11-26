@@ -67,7 +67,8 @@ Guarda las respuestas **literales y con fecha** en `nichos/shorts/canal.md` (pla
    3. «Selecciona `pega_aqui_tu_clave` y pega tu clave encima (Ctrl+V). Sin espacios ni comillas. Guarda con **Ctrl+S** y dime "listo".»
    Si `.env` no existe, que copie `.env.example`, lo pegue en la misma carpeta y le cambie el nombre a `.env`.
    **Nunca le pidas que la escriba en el chat; si lo hace, no la repitas y dile que la borre y cree otra en ElevenLabs.**
-2. Comprueba que funciona sin imprimirla: primero que ya no tiene el ejemplo (`grep -q "pega_aqui_tu_clave" .env && echo "falta reemplazar"`), y después `GET https://api.elevenlabs.io/v1/user/subscription` (gratis) leyendo la clave desde `.env` dentro del mismo comando. Apunta el plan, el saldo de caracteres y si tiene permiso `sound_generation` (SFX). Si da 401, la clave está mal copiada: que la pegue otra vez.
+2. Comprueba que funciona sin imprimirla: `<python> nichos/shorts/herramientas/comprobar_elevenlabs.py`. Detecta `.env.txt`, UTF-16/BOM, finales de línea de Windows (CRLF, que pegan un `\r` invisible a la clave), comillas, espacios y el ejemplo sin reemplazar, y prueba la clave (gratis). Si avisa de formato, ejecútalo con `--arreglar` (deja el `.env` limpio). Apunta el plan y el saldo que da. **No leas la clave con `grep | cut`:** en Windows arrastra el `\r` y da `invalid_api_key` aunque la clave esté bien. Si la necesitas en un comando, quita el `\r`: `tr -d '\r"' `.
+
 3. Voz: si usa ElevenLabs, que elija la voz en la web y diga su nombre; el creative-producer la anota en el perfil. El ritmo real (palabras/s) se mide con la primera toma.
 4. Biblioteca de sonido: crea `tools/architect/biblioteca/sfx/_originales/` y `tools/architect/biblioteca/reutilizables/CATALOGO.md` (si el instalador no lo hizo, cópialo de `plantillas/architect/`).
 

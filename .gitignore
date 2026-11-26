@@ -1,5 +1,7 @@
 # ── Secretos y configuración personal ──
 .env
+.env.*
+!.env.example
 .claude/settings.local.json
 
 # ── Estado y contenido del creador (no se suben) ──
