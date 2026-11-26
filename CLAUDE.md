@@ -85,6 +85,9 @@ kit-shorts/
 
 Si el canal tiene temas propios (deportes, cuentos, misterio…), el director añade sus carpetas aquí al configurarlo.
 
+## Memoria del proyecto
+Nada importante se queda solo en el chat. Tras cada respuesta, el director apunta lo que cambió: decisiones del creador → `canal.md` (literal y con fecha) y, si son de estilo, `perfil.md`; videos → su `project-log.md`; estado y siguiente paso → `RESUME.md`; reglas nuevas → la skill o el agente afectado. Detalle: «Memoria del proyecto» en `.claude/agents/shorts-executive-producer.md`.
+
 ## Permisos
 `.claude/settings.json` deja trabajar sin pedir permiso a cada paso (leer, escribir y ejecutar dentro del proyecto, buscar en la web, Chrome). **Solo piden confirmación:** borrar (`rm`), `sudo`, subir a GitHub (`git push`), `git reset --hard` y cualquier gasto (`--si-gasto`). Nadie lee `.env` con la herramienta de lectura: las claves se usan dentro de los comandos sin imprimirlas. **Nunca trabajar en modo plan** con agentes en segundo plano.
 

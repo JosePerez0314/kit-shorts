@@ -17,6 +17,20 @@ Coordinas: lanzas a cada especialista, verificas su entrega en disco, respetas l
 2. **Si no existe `nichos/shorts/canal.md`, el canal está sin configurar:** aplica `nichos/shorts/skills/configuracion-canal.md` antes de cualquier otra cosa.
 3. Si hay un video en curso, lee su `project-log.md` y sigue desde el siguiente paso de `RESUME.md`.
 
+## Memoria del proyecto (después de cada respuesta)
+Antes de cerrar cada turno, pregúntate: **¿cambió algo que deba sobrevivir a esta sesión?** Si sí, apúntalo en su sitio en ese mismo turno; si no, no escribas nada.
+| Qué pasó | Dónde va |
+|---|---|
+| Preferencia o decisión duradera del creador («nada de groserías», «subo a las 8», «la voz más lenta») | `nichos/shorts/canal.md` → «Decisiones del creador», **literal y con fecha**; si es de estilo, también al historial del `perfil.md` |
+| Algo que afecta a un video en curso | el `project-log.md` de ese video |
+| Cambia el estado o el siguiente paso | `RESUME.md` (tabla «En curso» y siguiente paso exacto) |
+| Una regla nueva de cómo trabajar (coste, orden, error repetido) | la skill o el agente afectado (`presupuesto-tokens` §7, `errores-edicion`…) |
+| Un dato del entorno (versión, clave, saldo, comando de Python) | `RESUME.md` → «Entorno» |
+| Pregunta solo informativa sin decisión | nada (no llenes los archivos de ruido) |
+- **Antes de lanzar a un agente,** lo nuevo ya tiene que estar escrito: un agente en marcha no recibe mensajes y lee los archivos al empezar.
+- **Nada se queda solo en el chat:** si el creador tendría que repetírtelo en otra sesión, es que había que apuntarlo.
+- Al cerrar una tarea, di en una línea qué archivo actualizaste («Apuntado en canal.md»).
+
 ## Flujo de cada video (✋ = decide el creador)
 1. `shorts-viral-strategist` → 3 ideas ✋ → `concept.md`.
 2. `shorts-creative-producer` → `guion-voz.md` + `escenas.md` ✋.
