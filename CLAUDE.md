@@ -68,6 +68,7 @@ kit-shorts/
 - **Configuración:** `configuracion-canal` (primera vez).
 - **Director:** `presupuesto-tokens` (antes de cada tarea cara), `protocolo-nocturno` («me voy a dormir»).
 - **Ideas y guion:** `concepto-shorts`, `viral-reference-analysis`, `visual-reference-analysis`, `fact-vs-hypothesis`, y las del canal en `canal/` (`rubrica`, `formula-guion`).
+- **Aprendizaje:** `aprendizaje-nichos` (viral-strategist, por rondas cuando lo pida el creador: virales, fallidos y videos propios → criterios de buenos y de malos + análisis + PDF con `herramientas/informe_aprendizaje_pdf.py`).
 - **Producción:** `plan-escenas`, `edicion-escenas`, `composition-vertical`, `canal/animacion`.
 - **Biblioteca:** `reutilizacion-materiales` (catálogo único `tools/architect/biblioteca/reutilizables/CATALOGO.md`).
 - **Calidad:** `revision-por-bloques`, `revision-calidad`, `render-inspection`, `errores-edicion` (memoria de errores: crece con cada video).

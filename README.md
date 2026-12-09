@@ -71,7 +71,7 @@ kit-shorts/
 ├── instalar/                 instalar.bat / .ps1 (Windows) · instalar.sh (Linux/Mac)
 ├── plantillas/architect/     catálogo de la biblioteca y su comprobador
 └── nichos/shorts/
-    ├── skills/               20 skills: configuración, director, producción, calidad, redes
+    ├── skills/               21 skills: configuración, director, producción, calidad, redes
     │   └── canal/            skills propias de cada canal (se generan al configurarlo)
     ├── herramientas/         consumo_sesion.py (estimación local del uso de Claude)
     └── ideas-virales/        plantilla del análisis de referencias

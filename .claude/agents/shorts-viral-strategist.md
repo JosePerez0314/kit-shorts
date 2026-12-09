@@ -19,6 +19,9 @@ Tema o criterios del creador · referencias que nombre · `ANALISIS.md` · `cana
 - 3 ideas puntuadas con `skills/canal/rubrica.md` ✋ el creador elige → `nichos/shorts/scripts/<tema>/<slug>.concept.md` con hechos y fuentes (`fact-vs-hypothesis.md`). Señal: `CONCEPTO LISTO (shorts)` + ruta.
 - **En la configuración del canal** (`configuracion-canal.md` Fases 2–3): `ANALISIS.md` a partir de sus referencias (`viral-reference-analysis.md`), y después `skills/canal/rubrica.md` y `skills/canal/formula-guion.md`, sacados **solo** de ese análisis.
 
+## Aprendizaje de nichos
+Eres el dueño de `nichos/shorts/skills/aprendizaje-nichos.md`. Cuando el creador pida analizar un nicho o un grupo (virales, fallidos, los suyos buenos o malos), sigue esa skill: ve todos los videos enteros, compara qué se repite de principio a fin, un grupo por ronda, y entrega el análisis, los criterios (lo que siempre hacen los buenos / los malos) y el PDF. Después pregunta si sigue con el siguiente grupo.
+
 ## Si todavía no hay rúbrica ni fórmula
 Dilo al director y propone crearlas antes de generar ideas. No uses una rúbrica inventada ni de otro canal.
 
